@@ -1,0 +1,66 @@
+# Lauren Tan · pstack
+
+[全部 60 个技能](.agents/skills) · [来源](.agents/SOURCE.md) · [许可](.agents/LICENSE)
+
+将本目录作为独立项目打开，可使用本组项目技能。从 $poteto-help 开始。部分流程依赖 Cursor。
+
+- [architect](.agents/skills/architect/SKILL.md)　确定功能接口和模块边界
+- [arena](.agents/skills/arena/SKILL.md)　让多个候选方案竞争并比较结果
+- [automate-me](.agents/skills/automate-me/SKILL.md)　寻找适合自动化的重复工作
+- [benchmark-checklist](.agents/skills/benchmark-checklist/SKILL.md)　检查性能测试设计
+- [blast-radius](.agents/skills/blast-radius/SKILL.md)　分析变更可能影响的功能
+- [bro](.agents/skills/bro/SKILL.md)　用通俗语言重述上条消息
+- [correct](.agents/skills/correct/SKILL.md)　归纳反复出现的错误并改进流程
+- [create-formal-verification-skill](.agents/skills/create-formal-verification-skill/SKILL.md)　创建形式化验证技能
+- [create-verification-skill](.agents/skills/create-verification-skill/SKILL.md)　创建项目验证技能
+- [figure-it-out](.agents/skills/figure-it-out/SKILL.md)　为特殊任务设计可验证的步骤
+- [how](.agents/skills/how/SKILL.md)　解释子系统如何运行
+- [in-your-own-words](.agents/skills/in-your-own-words/SKILL.md)　动手前复述对目标的理解
+- [interrogate](.agents/skills/interrogate/SKILL.md)　尝试复现变更中潜藏的问题
+- [ketchup-video](.agents/skills/ketchup-video/SKILL.md)　制作进度简报视频
+- [ketchup](.agents/skills/ketchup/SKILL.md)　概述本轮进展及待决事项
+- [maintain-formal-verification-skill](.agents/skills/maintain-formal-verification-skill/SKILL.md)　更新形式化验证技能
+- [maintain-verification-skill](.agents/skills/maintain-verification-skill/SKILL.md)　维护已有验证流程
+- [make-bot-ui](.agents/skills/make-bot-ui/SKILL.md)　为机器人建立操作界面
+- [no-comments](.agents/skills/no-comments/SKILL.md)　精简不必要的代码注释
+- [no-prose](.agents/skills/no-prose/SKILL.md)　减少多余文字输出
+- [poteto-help](.agents/skills/poteto-help/SKILL.md)　查找 pstack 的适用流程
+- [poteto-mode](.agents/skills/poteto-mode/SKILL.md)　按任务选择 pstack 工程流程
+- [principle-attack-the-premise](.agents/skills/principle-attack-the-premise/SKILL.md)　检验基本假设
+- [principle-boundary-discipline](.agents/skills/principle-boundary-discipline/SKILL.md)　明确模块边界
+- [principle-build-the-lever](.agents/skills/principle-build-the-lever/SKILL.md)　优先构建可复用工具
+- [principle-encode-lessons-in-structure](.agents/skills/principle-encode-lessons-in-structure/SKILL.md)　把经验固化为规则
+- [principle-exhaust-the-design-space](.agents/skills/principle-exhaust-the-design-space/SKILL.md)　比较可能的设计方案
+- [principle-experience-first](.agents/skills/principle-experience-first/SKILL.md)　先考虑使用体验
+- [principle-explain-the-number](.agents/skills/principle-explain-the-number/SKILL.md)　解释数字的来源和口径
+- [principle-fix-root-causes](.agents/skills/principle-fix-root-causes/SKILL.md)　找到并解决根本原因
+- [principle-foundational-thinking](.agents/skills/principle-foundational-thinking/SKILL.md)　从基础事实出发分析
+- [principle-guard-the-context-window](.agents/skills/principle-guard-the-context-window/SKILL.md)　控制上下文占用
+- [principle-laziness-protocol](.agents/skills/principle-laziness-protocol/SKILL.md)　减少无效工作
+- [principle-make-operations-idempotent](.agents/skills/principle-make-operations-idempotent/SKILL.md)　避免重复执行造成重复结果
+- [principle-migrate-callers-then-delete-legacy-apis](.agents/skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md)　先迁移调用方再删除旧接口
+- [principle-minimize-reader-load](.agents/skills/principle-minimize-reader-load/SKILL.md)　降低阅读理解负担
+- [principle-model-the-domain](.agents/skills/principle-model-the-domain/SKILL.md)　根据真实业务建模
+- [principle-never-block-on-the-human](.agents/skills/principle-never-block-on-the-human/SKILL.md)　在授权内继续可独立完成的工作
+- [principle-outcome-oriented-execution](.agents/skills/principle-outcome-oriented-execution/SKILL.md)　围绕最终结果执行
+- [principle-prove-it-works](.agents/skills/principle-prove-it-works/SKILL.md)　用证据验证结果
+- [principle-redesign-from-first-principles](.agents/skills/principle-redesign-from-first-principles/SKILL.md)　从第一性原理重新设计
+- [principle-separate-before-serializing-shared-state](.agents/skills/principle-separate-before-serializing-shared-state/SKILL.md)　分离共享状态并减少排队
+- [principle-sequence-verifiable-units](.agents/skills/principle-sequence-verifiable-units/SKILL.md)　拆分可独立验证的步骤
+- [principle-subtract-before-you-add](.agents/skills/principle-subtract-before-you-add/SKILL.md)　先精简再增加功能
+- [principle-test-behavior-not-implementation](.agents/skills/principle-test-behavior-not-implementation/SKILL.md)　测试对外行为
+- [principle-type-system-discipline](.agents/skills/principle-type-system-discipline/SKILL.md)　规范数据类型
+- [pstack-tdd](.agents/skills/pstack-tdd/SKILL.md)　用失败测试复现并修复故障
+- [pstack-teach](.agents/skills/pstack-teach/SKILL.md)　解释现有系统的原理与设计原因
+- [recall](.agents/skills/recall/SKILL.md)　回顾相关历史
+- [reflect](.agents/skills/reflect/SKILL.md)　反思工作过程与经验
+- [reframe](.agents/skills/reframe/SKILL.md)　重新界定问题
+- [setup-pstack](.agents/skills/setup-pstack/SKILL.md)　配置 Cursor 的模型选择
+- [sharpen](.agents/skills/sharpen/SKILL.md)　改进提示词的专业性
+- [show-me-your-work](.agents/skills/show-me-your-work/SKILL.md)　记录可审查的决策依据
+- [statechart](.agents/skills/statechart/SKILL.md)　分析状态变化并绘制图表
+- [swarm](.agents/skills/swarm/SKILL.md)　协调多智能体分工
+- [technical-writing](.agents/skills/technical-writing/SKILL.md)　撰写技术说明
+- [typescript-best-practices](.agents/skills/typescript-best-practices/SKILL.md)　检查 TypeScript 开发规范
+- [unslop](.agents/skills/unslop/SKILL.md)　精简写作中的套话
+- [why](.agents/skills/why/SKILL.md)　追溯设计原因
